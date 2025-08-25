@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bavya - Portfolio</title>
+<style>
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ede7f6, #d1c4e9);
+  color: #333;
+
+  /* Darker hearts background */
+  background-image: 
+    radial-gradient(circle at 20% 20%, rgba(128,0,128,0.5) 6%, transparent 20%),
+    radial-gradient(circle at 80% 30%, rgba(148,0,211,0.4) 6%, transparent 20%),
+    radial-gradient(circle at 30% 70%, rgba(106,90,205,0.5) 6%, transparent 20%),
+    radial-gradient(circle at 70% 80%, rgba(75,0,130,0.4) 6%, transparent 20%);
+  background-size: 150px 150px;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+  overflow: hidden;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #7b1fa2, #6a1b9a);
+  color: #fff;
+  padding: 25px 0;
+  min-height: 70px;
+  border-bottom: #4a148c 3px solid;
+  text-align: center;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+header a {
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 16px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+header a:hover {
+  color: #d1c4e9;
+}
+header li {
+  display: inline;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+#hero {
+  background: #f3e5f5;
+  padding: 40px 0;
+  text-align: center;
+  border-radius: 15px;
+  margin-top: 20px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+}
+#hero h1 {
+  font-size: 2.5rem;
+  color: #6a1b9a;
+}
+#hero h2 {
+  font-size: 1.2rem;
+  color: #5e548e;
+}
+
+/* Section */
+section {
+  padding: 25px 20px;
+  background: #fff;
+  margin: 25px 0;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.08);
+}
+section h2 {
+  text-align: center;
+  color: #8e24aa;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+h3 {
+  color: #6a1b9a;
+}
+
+/* Work & Project Items */
+.work-item, .project-item {
+  margin-bottom: 25px;
+  border-left: 5px solid #8e24aa;
+  padding-left: 15px;
+  background: #f8eaf6;
+  padding: 15px;
+  border-radius: 10px;
+  transition: transform 0.3s, background 0.3s;
+}
+.work-item:hover, .project-item:hover {
+  transform: translateY(-5px);
+  background: #ede7f6;
+}
+.project-item p {
+  font-style: italic;
+}
+
+/* Links in projects */
+.project-item a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  background: #8e24aa;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+.project-item a:hover {
+  background: #6a1b9a;
+}
+
+/* Contact Section */
+#contact a {
+  color: #6a1b9a;
+  text-decoration: none;
+  font-weight: bold;
+}
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  margin-top: 20px;
+  color: #fff;
+  background: linear-gradient(135deg, #6a1b9a, #4a148c);
+  text-align: center;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container">
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#internships">Internships</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<div class="container">
+<section id="hero">
+<h1>Hi I’m Bavya Sarda</h1>
+<h2>Pre-Final Year B.Tech Computer Science Engineering Student</h2>
+</section>
+
+<section id="about">
+<h2>Who Am I?</h2>
+<p>
+I'm a Pre-final year B.Tech Computer Science Engineering student at Galgotias University (Batch 2023-2027), specializing in Data Science. I have a strong foundation in Data Structures and Algorithms using Java, and I actively sharpen my coding and problem solving skills through hands-on projects and regular practice.
+</p>
+<p>
+Beyond academics, I'm deeply interested in how AI can be combined with software development to create real-world impact. I'm currently building practical experience in Web Development working across both frontend and backend and to understand how modern, scalable applications come together.
+</p>
+<p>
+My goal is to become a well-rounded Software Engineer with strong expertise in AI systems, clean and maintainable code, and advanced Machine Learning and Deep Learning algorithms. I am passionate about continuous learning, building impactful technologies, and pushing myself to grow both as a developer and as a problem-solver.
+</p>
+<h3>What I'm Currently Learning</h3>
+<ul>
+<li>Web Development</li>
+<li>Data Structures & Algorithms</li>
+<li>Artificial Intelligence & Machine Learning</li>
+<li>Advanced Deep Leaning</li>
+<li>Critical Thinking & Software Design</li>
+</ul>
+</section>
+
+<section id="internships">
+<h2>Work Experience & Internships</h2>
+<article class="work-item">
+<h3> CloudBird Digital | Subject Matter Expert </h3>
+<p>May 2024- June 2024</p>
+<ul>
+<li>Provided accurate, in-depth knowledge of science and mathematics concepts, ensuring clarity, correctness, and alignment with curriculum standards.</li>
+<li>Designs, reviews, and enhances educational materials, assessments, and teaching strategies to make learning effective and engaging.</li>
+<li>Assisted educators and learners by clarifying complex topics, offering solutions, and mentoring to improve subject understanding and application.</li>
+</ul>
+</article>
+<article class="work-item">
+<h3>HCL Jigsaw | Student Mentor</h3>
+<p>Jul 2025 – Present</p>
+<ul>
+<li>Guiding and mentoring students through Round 2 of their projects in the HCL Jigsaw National Hackathon</li>
+<li>Provided technical and strategic support to young innovators, helping them enhance their solutions and prepare for competitive evaluation.</li>
+<li>Developed leadership, collaboration, and mantoring skills while contributing to a national-level innovation platform organized by HCL.</li>
+</ul>
+</article>
+<article class="work-item">
+<h3>Vault of Code | Web Development Intern</h3>
+<p>Aug 2025 – Present</p>
+<ul>
+<li>Working on building a Student LMS Portal from scratch.</li>
+<li>Developing the frontend using HTML, CSS, React.js, and Bootstrap for a responsive and user-friendly UI.</li>
+<li>Backend development handled using Node.js, with data storage and retrieval through MongoDB.</li>
+<li>Gaining web development experience and collaborating in an agile, project-based environment.</li>
+</ul>
+</article>
+<article class="work-item">
+<h3>InAmigos Foundation(IAF) | Fundraizing Intern</h3>
+<p>April 2023 </p>
+<ul>
+<li>Assisted in planning and executing fundraizing compaigns.</li>
+<li>Engaged with donors and contribued to outreach activities.</li>
+<li>Supported resources mobilization to strengthen community projects.</li>
+</ul>
+</article>
+<article class="work-item">
+<h3>Yayskool | Online Educator</h3>
+<p>April 2024 – May 2024</p>
+<ul>
+<li>Created and delivered video lessons for students across India.</li>
+<li>Supported learners in strengthening their concepts and skills.</li>
+<li>Contributed to enhancing student success through engaging e-learning.</li>
+</ul>
+</article>
+<article class="work-item">
+<h3>Keshav Classes | Quality Control Associate</h3>
+<p>March 2023 – April 2024</p>
+<ul>
+<li>Evaluated and ensured quality of educational content.</li>
+<li>Reviewed teaching videos and shared feedback.</li>
+<li>Assisted in SEO and digital content creation.</li>
+</ul>
+</article>
+</section>
+
+<section id="projects">
+<h2>Project Highlights</h2>
+<article class="project-item">
+<h3>Medical Recommendation System</h3>
+<p>
+Designed a Flask-based ML system that predicts diseases from symptoms and provides medicine and health recommendations.
+<br><strong>Tech Stack:</strong> Python, Flask, Machine Learning(scikit-learn/Pandas/Numpy), HTML/CSS. 
+</p>
+<a href="#">Read more</a>
+</article>
+<article class="project-item">
+<h3>Mental Health Text Classification</h3>
+<p>
+A Deep Learning Model using BERT to classify and analyze mental health-related text for better understanding and support.
+<br><strong>Tech Stack:</strong> Python, HuggingFace Transformers, BERT, pyTorch, Pandas, NumPy.
+</p>
+<a href="#">Read more</a>
+</article>
+<article class="project-item">
+<h3>BookMySlot- Online Booking System </h3>
+<p>
+It is simple online booking system that alows users to schedule and manage appointments seamlessly.
+<br><strong>Tech Used:</strong> HTML, CSS, JavaScript.
+</p>
+<a href="#">Read more</a>
+</article>
+<article class="project-item">
+<h3>StudySphere</h3>
+<p>
+Launched in March 2025, StudySphere is an educational platform built to centralize learning resources and improve academic collaboration.
+<br><strong>Tech Stack:</strong> HTML, CSS, JavaScript, React.js, Next.js, Firebase, Vercel.
+</p>
+<a href="#">Read more</a>
+</article>
+<article class="project-item">
+<h3>Language Translation</h3>
+<p>
+A neural machine translation system that translates text from English to Urdu using pre-trained HuggingFace Transformer models. 
+<br><strong>Tech Stack:</strong> Python, HuggingFace Transformer, Pytorch, NLP, Tokenizer.
+</p>
+<a href="#">Read more</a>
+</article>
+<article class="project-item">
+<h3>AI-Powered Resume Screening System</h3>
+<p>
+A machine learning–based system that automates resume categorization, extracts key details, and provides personalized job recommendations.
+<br><strong>Tech Used:</strong> Python, NLP, Scikit-learn, Pandas, NumPy, Flask, NLTK/Spacy.
+</p>
+<a href="#">Read more</a>
+</article>
+</section>
+
+<section id="contact">
+<h2>Get in touch</h2>
+<p>Always feel free to contact & hire me.</p>
+<p>I'm always open to feedback. Share your thoughts!</p>
+<p>
+<strong>Email:</strong> <a href="mailto:bhavyasarda08@gmail.com">bhavyasarda08@gmail.com</a>
+</p>
+<p>
+<strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/bavya-sarda-8a5011270/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn Profile</a>
+</p>
+<p>
+<strong>GitHub:</strong> <a href="https://github.com/Bhavya0608-hub">GitHub Profile</a>
+</p>
+</section>
+</div>
+
+<footer>
+<p>© 2025 Developed by Bavya Sarda. All rights reserved.</p>
+</footer>
+</body>
+</html>
